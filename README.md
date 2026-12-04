@@ -3,6 +3,10 @@
 A leverless (Hitbox-style) fighting game controller built on a Raspberry Pi Pico.
 It enumerates as a USB HID gamepad and was tested with Street Fighter 6 on PC.
 
+## Demo
+[![Pico Leverless Controller demo](https://img.youtube.com/vi/3yug2Q9ZL5w/hqdefault.jpg)](https://www.youtube.com/watch?v=3yug2Q9ZL5w)
+
+Click the image to watch the controller working in Street Fighter 6.
 ![Breadboard prototype](docs/prototype.jpg)
 
 ## Features
